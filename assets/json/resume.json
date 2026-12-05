@@ -25,15 +25,17 @@
   "work": [
     {
       "name": "FocoosAI",
-      "position": "Co-Founder",
+      "category": "industrial",
+      "position": "Co-Founder and Scientific Advisor",
       "url": "https://www.focoos.ai/",
-      "startDate": "2023/11",
+      "startDate": "2022/11",
       "summary": "Startup spin-off of Politecnico di Torino, whose mission is to automatically design neural models with efficiency in mind, optimizing resources and leveraging advanced algorithms to reduce latency and increase processing speed.",
       "highlights": ["Pre-seed round completed."],
       "location": "Torino (Italy)"
     },
     {
       "name": "Politecnico di Torino",
+      "category": "academic",
       "position": "Assistant Professor non tenured (RTD-A)",
       "url": "https://www.polito.it/personale?p=carlo.masone",
       "startDate": "2022/10",
@@ -43,7 +45,8 @@
     },
     {
       "name": "Consorzio Interuniversitario Nazionale per l’Informatica (CINI)",
-      "position": "Postdoctoral researcher",
+      "category": "academic",
+      "position": "Post-doc",
       "url": "https://www.consorzio-cini.it/index.php/en/",
       "startDate": "2021/06",
       "endDate": "2022/09",
@@ -53,7 +56,8 @@
     },
     {
       "name": "Italian Institute of Technology (IIT)",
-      "position": "Postdoctoral researcher",
+      "category": "academic",
+      "position": "Post-doc",
       "url": "https://www.iit.it/",
       "startDate": "2020/08",
       "endDate": "2021/05",
@@ -63,6 +67,7 @@
     },
     {
       "name": "Italdesign Giugiaro S.p.a.",
+      "category": "industrial",
       "position": "Autonomous Driving Specialist",
       "url": "https://www.iit.it/",
       "startDate": "2017/07",
@@ -73,7 +78,8 @@
     },
     {
       "name": "Max Planck Institute for Biological Cybernetics",
-      "position": "Postdoctoral researcher",
+      "category": "academic",
+      "position": "Post-doc",
       "url": "https://www.kyb.tuebingen.mpg.de/person/58387/84285",
       "startDate": "2014/04",
       "endDate": "2017/05",
@@ -84,20 +90,24 @@
   ],
   "education": [
     {
-      "institution": "Max Planck Institute for Biological Cybernetic, University of Stuttgart",
+      "institution": "University of Stuttgart (joint with Max Planck Institute for Biological Cybernetics)",
       "location": "Tübingen (Germany)",
       "url": "https://www.kyb.tuebingen.mpg.de/person/58387/84285",
-      "area": "Robotics and shared control",
+      "area": "Systems Engineering",
       "studyType": "PhD",
       "startDate": "2010/02",
       "endDate": "2014/03",
       "score": "magna cum laude",
-      "courses": ["Magna cum laude", "Thesis: Planning and control for robotic tasks with a human-in-the-loop -- http://dx.doi.org/10.18419/opus-4589"]
+      "courses": [
+        "Magna cum laude",
+        "Thesis: Planning and control for robotic tasks with a human-in-the-loop -- http://dx.doi.org/10.18419/opus-4589",
+        "Advisors: Prof. Frank Allgöwer and Prof. Heinrich H. Bülthoff"
+      ]
     },
     {
       "institution": "ETH Zurich",
       "location": "Zurich, Switzerland",
-      "area": "Robotics summer School on Autonomous Micro Aerial Vehicles: Design, Perception and Control",
+      "area": "Autonomous Micro Aerial Vehicles: Design, Perception and Control",
       "studyType": "Summer School",
       "startDate": "2011/07",
       "endDate": "2011/07",
@@ -106,7 +116,7 @@
     {
       "institution": "Technische Universität München",
       "location": "Munich, Germany",
-      "area": "Telerobotics summer School",
+      "area": "Telerobotics",
       "studyType": "Summer School",
       "startDate": "2010/07",
       "endDate": "2010/07",
@@ -116,19 +126,27 @@
       "institution": "Sapienza University of Rome",
       "location": "Rome, Italy",
       "url": "https://www.uniroma1.it/it/pagina-strutturale/home",
-      "area": "Systems and Control Engineering",
-      "studyType": "Master degree",
+      "area": "Systems Engineering",
+      "studyType": "M.Sc.",
       "startDate": "2006/04",
       "endDate": "2010/01",
       "score": "110/110 cum laude",
       "courses": ["110/110 cum laude", "Thesis: Design, implementation and evaluation of a washout algorithm for a motion simulator using an anthropomorphic manipulator"]
     },
     {
+      "institution": "Max Planck Institute for Biological Cybernetics",
+      "location": "Tübingen, Germany",
+      "studyType": "Visiting M.Sc. thesis researcher",
+      "startDate": "2006/04",
+      "endDate": "2010/01",
+      "courses": ["Autonomous Robotics and Human-Machine Systems group", "Supervisor: Dr. Paolo Robuffo Giordano"]
+    },
+    {
       "institution": "Sapienza University of Rome",
       "location": "Rome, Italy",
       "url": "https://www.uniroma1.it/it/pagina-strutturale/home",
       "area": "Systems and Automation Engineering",
-      "studyType": "Bachelor degree",
+      "studyType": "B.Sc.",
       "startDate": "2002/10",
       "endDate": "2006/03",
       "score": "110/110 cum laude",
@@ -231,76 +249,165 @@
       "url": "https://www.italdesign.it/project/wheem-i/"
     }
   ],
-  "habilitation":[
+  "habilitation": [
+    {
+      "startDate": "2026/07",
+      "endDate": "2038/07",
+      "location": "Italy",
+      "name": "Sector 01/B1 – Informatica",
+      "summary": "II Fascia (Associate Professor)"
+    },
+    {
+      "startDate": "2024/11",
+      "endDate": "2036/11",
+      "location": "Italy",
+      "name": "Sector 09/H1 – Sistemi di Elaborazione delle Informazioni",
+      "summary": "II Fascia (Associate Professor)"
+    },
     {
       "startDate": "2023/11",
-      "endDate": "2034/11",
+      "endDate": "2035/11",
       "location": "Italy",
-      "name": "Habilitation for II Level professorship (Associate Level)",
-      "summary": "National Scientific Habilitation for Associate professorship in Systems and Control Engineering (academic field 09/G1)"
+      "name": "Sector 09/G1 – Automatica",
+      "summary": "II Fascia (Associate Professor)"
     }
   ],
   "honors and awards": [
     {
+      "category": "Reviewer Recognition",
+      "title": "Outstanding Reviewer",
+      "date": "2025",
+      "inline_detail": "ICCV",
+      "awarder": "IEEE/CVF International Conference on Computer Vision (ICCV)"
+    },
+    {
+      "category": "Reviewer Recognition",
+      "title": "Outstanding Reviewer",
+      "date": "2025",
+      "inline_detail": "CVPR",
+      "awarder": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+    },
+    {
+      "category": "Reviewer Recognition",
+      "title": "Outstanding Reviewer",
+      "date": "2024",
+      "inline_detail": "CVPR",
+      "awarder": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "url": "https://media.eventhosts.cc/Conferences/CVPR2024/CVPR_main_conf_2024.pdf",
+      "summary": "Top 2% of reviewers"
+    },
+    {
+      "category": "Reviewer Recognition",
+      "title": "Reviewer of the Month",
+      "date": "2023-10",
+      "dateLabel": "10/2023",
+      "awarder": "Communications Engineering (Nature Portfolio)",
+      "url": "https://www.nature.com/commseng/referees/reviewer-of-the-month"
+    },
+    {
+      "category": "Reviewer Recognition",
+      "title": "Outstanding Reviewer",
+      "date": "2023",
+      "inline_detail": "CVPR",
+      "awarder": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "url": "https://cvpr2023.thecvf.com/Conferences/2023/OutstandingReviewers",
+      "summary": "Top 3.5% of reviewers"
+    },
+    {
+      "category": "Reviewer Recognition",
+      "title": "Outstanding Reviewer",
+      "date": "2022",
+      "inline_detail": "CVPR",
+      "awarder": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "url": "https://cvpr2022.thecvf.com/outstanding-reviewers",
+      "summary": "Top 0.9% of reviewers"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "Oral Recognition",
+      "date": "2026",
+      "awarder": "CVPR",
+      "summary": "MARCO: Navigating the Unseen Space of Semantic Correspondence"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "Oral Recognition",
+      "date": "2026",
+      "awarder": "CVPR",
+      "summary": "INSID3: Training-Free In-Context Segmentation with DINOv3"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "Spotlight Recognition",
+      "date": "2025",
+      "awarder": "NeurIPS",
+      "summary": "SANSA: Unleashing the Hidden Semantics in SAM2 for Few-Shot Segmentation"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "Highlight Recognition",
+      "date": "2025",
+      "awarder": "CVPR",
+      "summary": "SAMWISE: Infusing Wisdom in SAM2 for Text-Driven Video Segmentation"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "Highlight Recognition",
+      "date": "2024",
+      "awarder": "CVPR",
+      "summary": "The Unreasonable Effectiveness of Pre-Trained Features for Camera Pose Refinement"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "Oral Recognition",
+      "date": "2023",
+      "awarder": "ICCV",
+      "summary": "Unmasking Anomalies in Road-Scene Segmentation"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "Oral Recognition",
+      "date": "2022",
+      "awarder": "CVPR",
+      "summary": "Deep Visual Geo-localization Benchmark"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "JTCF Novel Technology Paper Award for Amusement Culture · Winner",
+      "date": "2016",
+      "awarder": "IROS",
+      "url": "https://www.ieee-ras.org/about-ras/latest-news/842-iros-2016-award-winners-announced",
+      "summary": "The CableRobot Simulator – Large Scale Motion Platform Based on Cable Robot Technology"
+    },
+    {
+      "category": "Paper Distinctions",
+      "title": "Best Paper Award · Finalist",
+      "date": "2016",
+      "awarder": "ICIA",
+      "summary": "Modeling and Analysis of Cable Vibrations for a Cable-Driven Parallel Robot"
+    },
+    {
+      "category": "Other Distinctions",
       "title": "ELLIS membership",
       "date": "2024",
       "awarder": "European Laboratory for Learning and Intelligent Systems",
       "url": "https://ellis.eu/members",
-      "summary": "Accepted as a member of the European Lab for Learning & Intelligent Systems (ELLIS), within the ELLIS Turin Unit.  Candidates for memberships are vetted by a committee based on their scientific resume in the field of machine learning.'"
+      "summary": "Member of the ELLIS Turin Unit"
     },
     {
-      "title": "Outstanding reviewer",
-      "date": "2024",
-      "awarder": "2024 IEEE/CVF International Conference on Computer Vision and Pattern Recognition (CVPR)",
-      "url": "https://media.eventhosts.cc/Conferences/CVPR2024/CVPR_main_conf_2024.pdf",
-      "summary": "Recognized as a Top 2% reviewer.'"
-    },
-    {
-      "title": "Reviewer of the month",
-      "date": "2023",
-      "awarder": "Nature - Communications Engineering",
-      "url": "https://www.nature.com/commseng/referees/reviewer-of-the-month",
-      "summary": "Reviewer of the month recognition by the Nature - Communications Engineering journal for the month of October 2023."
-    },
-    {
-      "title": "Outstanding reviewer",
-      "date": "2023",
-      "awarder": "2023 IEEE/CVF International Conference on Computer Vision and Pattern Recognition (CVPR)",
-      "url": "https://cvpr2023.thecvf.com/Conferences/2023/OutstandingReviewers",
-      "summary": "Recognized as a Top 3.5% reviewer.'"
-    },
-    {
-      "title": "Outstanding reviewer",
-      "date": "2022",
-      "awarder": "2022 IEEE/CVF International Conference on Computer Vision and Pattern Recognition (CVPR)",
-      "url": "https://cvpr2022.thecvf.com/outstanding-reviewers",
-      "summary": "Recognized as a Top 0.9% reviewer.'"
-    },
-    {
-      "title": "Finalist at the Mobility Unlimited Challenger",
+      "category": "Other Distinctions",
+      "title": "Mobility Unlimited Challenge · Finalist",
       "date": "2019",
       "awarder": "Toyota Mobility Foundation",
       "url": "https://mobilityunlimited.org/",
-      "summary": "Finalist with Italdesign’s team WheeM-i of the Mobility Unlimited Challenge organized by the Toyota Mobility Foundation. As a finalist, the team was awarded a development grant of $500k. I was the team’s technical responsible at the pitch presentation for the judging panel that selected the finalists."
+      "summary": "Technical Lead and judging-panel spokesperson for Italdesign’s WheeM-i team"
     },
     {
-      "title": "IROS JTCF Novel Technology Paper Award for Amusement Culture (winner)",
-      "date": "2016",
-      "awarder": "2016 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "url": "https://www.ieee-ras.org/about-ras/latest-news/842-iros-2016-award-winners-announced",
-      "summary": "IROS JTCF Novel Technology Paper Award for Amusement Culture (winner), at the 2016 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), for the paper 'The CableRobot Simulator - Large Scale Motion Platform Based on Cable Robot Technology'. "
-    },
-    {
-      "title": "Best Paper Award (finalist)",
-      "date": "2016",
-      "awarder": "2016 IEEE International Conference on Information and Automation (ICIA)",
-      "summary": "Best Paper Award (finalist) for the paper ' Modeling and Analysis of Cable Vibrations for a Cable-Driven Parallel Robot'."
-    },
-    {
-      "title": "Wow-Factor award (winner)",
+      "category": "Other Distinctions",
+      "title": "Wow-Factor Award · Winner",
       "date": "2011",
-      "awarder": "2011 Joint Virtual Reality Conference (JVRC)",
-      "summary": "Winner of the 'Wow-Factor award' for the best multimedia content presented at the conference. The prize was awarded for a video demonstrating the operation of the MPI CyberMotion Simulator. "
+      "awarder": "Joint Virtual Reality Conference (JVRC)",
+      "summary": "Best multimedia content for a video demonstrating the MPI CyberMotion Simulator"
     }
   ],
   "editorial activities": [

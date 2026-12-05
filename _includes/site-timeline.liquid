@@ -1,0 +1,29 @@
+{% if include.entries.size > 0 %}
+  {% assign timeline_date_format = include.date_format | default: '%Y' %}
+  {% assign timeline_heading_tag = include.heading_tag | default: 'h3' %}
+  <ul class="cm-entry-list cm-timeline">
+    {% for row in include.entries %}
+      {% assign item = row.items | first | default: row %}
+      {% assign group_size = row.items.size | default: 0 %}
+      <li>
+        {% if group_size > 1 %}
+          <span class="cm-venue">various</span>
+        {% elsif item.dateLabel %}
+          <span class="cm-venue">{{ item.dateLabel | escape }}</span>
+        {% elsif item.startDate %}
+          <span class="cm-venue">{{ item.startDate | date: timeline_date_format }}{% unless item.startDate == item.endDate %}–{% if item.endDate %}{{ item.endDate | date: timeline_date_format }}{% else %}present{% endif %}{% endunless %}</span>
+        {% else %}
+          <span class="cm-venue">{{ item.date | slice: 0, 4 }}</span>
+        {% endif %}
+        <div>
+          <{{ timeline_heading_tag }}>{% if group_size > 1 %}{{ group_size }}x {% endif %}{{ item[include.heading] | escape }}{% if include.field and item[include.field] %} in {{ item[include.field] | escape }}{% endif %}{% if item.inline_detail %} - {{ item.inline_detail | escape }}{% endif %}</{{ timeline_heading_tag }}>
+          {% if group_size > 1 %}
+            <p>{{ row.items | map: 'date' | uniq | sort | join: ', ' | escape }}</p>
+          {% elsif item[include.detail] and item.inline_detail == nil %}
+            <p>{{ item[include.detail] | escape }}{% if include.additional_detail and item[include.additional_detail] %} · {{ item[include.additional_detail] | escape }}{% endif %}</p>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}

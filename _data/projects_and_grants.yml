@@ -1,0 +1,102 @@
+- title: Research Contracts
+  entries:
+    - title: AI-based planetary rover localization
+      startDate: '2026/09'
+      endDate: '2027/02'
+      detail: Co-Principal Investigator · Altec S.p.A.
+    - title: Uncertainty quantification for autonomous driving
+      startDate: '2024/11'
+      endDate: '2025/11'
+      detail: Co-Principal Investigator with Tatiana Tommasi · Astor s.r.l.
+    - title: Image geolocalization using ground and aerial data
+      startDate: '2023/10'
+      endDate: '2024/07'
+      detail: Principal Investigator · CINI, with support from the Presidenza del Consiglio dei Ministri
+    - title: VIDESEC · Visual geolocalization
+      startDate: '2020/08'
+      endDate: '2023/10'
+      detail: Co-Principal Investigator with Barbara Caputo · CINI, with support from the Presidenza del Consiglio dei Ministri
+
+- title: Awarded Competitive Projects
+  entries:
+    - title: SPIDER · Sistema Predittivo Integrato di Diagnostica Efficientamento e Riparazione
+      startDate: '2025/06'
+      endDate: '2026/12'
+      detail: Supported proposal writing for PI Tatiana Tommasi · Mission Innovation 2.0, Ministero dell’Ambiente e della Sicurezza Energetica
+    - title: SIREN · Smart robotics for the textile industry
+      startDate: '2025/10'
+      endDate: '2027/04'
+      detail: Project team member under PI Tatiana Tommasi · TRAPEZIO, Fondazione Compagnia di San Paolo
+    - title: MAPP · Musei Alpini Phygitali e Partecipativi
+      startDate: '2024/03'
+      endDate: '2025/09'
+      detail: >-
+        Supported proposal writing and served as Principal Investigator for the Aditus s.r.l. research subcontract ·
+        NODES, Spoke 4 (Montagna Digitale e Sostenibile), NextGenerationEU (ECS00000036)
+    - title: FAIR · Future AI Research
+      startDate: '2023/07'
+      endDate: '2025/07'
+      detail: >-
+        Adjunct Task Leader for parallel visual learning and sensing in 2D and 3D (tasks 7.4.3 and 7.4.4),
+        Spoke 7 (Edge and Exascale AI) · PNRR – NextGenerationEU (CUP E13C22001800001)
+
+- title: Awarded Grants
+  programs:
+    - name: ISCRA-C
+      entries:
+        - title: MI4DOF · Multi-future Instance-aware 4D Occupancy Forecasting
+          startDate: '2026/10'
+          endDate: '2027/07'
+          detail: Principal Investigator · Leonardo HPC
+        - title: DisGeo · Distributed and scalable visual geolocalization
+          startDate: '2023/08'
+          endDate: '2024/05'
+          detail: Principal Investigator · Leonardo HPC
+        - title: GeoWarp · Viewpoint-invariant geolocalization
+          startDate: '2022/04'
+          endDate: '2023/01'
+          detail: Principal Investigator · Marconi100 HPC
+        - title: MaGeo · Massive-scale visual geolocalization
+          startDate: '2021/06'
+          endDate: '2022/03'
+          detail: Principal Investigator · Marconi100 HPC
+    - name: ISCRA-B
+      entries:
+        - title: UniCo · Universal model for visual correspondences
+          startDate: '2026/01'
+          endDate: '2027/01'
+          detail: Principal Investigator · Leonardo HPC
+        - title: LarGeo · Large-scale and distributed geo-localization
+          startDate: '2023/11'
+          endDate: '2024/11'
+          detail: Principal Investigator · Leonardo HPC
+  entries:
+    - title: Young Researchers Start-Up Grant
+      date: '2022'
+      detail: Politecnico di Torino
+
+- title: Industrial Projects
+  entries:
+    - title: TechDemo · Self-driving development platform
+      dateLabel: '2017–2018'
+      detail: Project member for self-driving perception, planning, and control · Italdesign
+    - title: Pop.Up Next · Concept for ground and aerial transportation
+      dateLabel: '2017–2019'
+      detail: Project member for self-driving perception, planning, and control · Italdesign
+    - title: WheeM-i · Micromobility vehicle for wheelchair users
+      dateLabel: '2018–2020'
+      detail: Technical lead for assistive features and spokesperson at the Mobility Unlimited Challenge judging panel · Italdesign
+
+- title: Submitted Competitive Projects
+  entries:
+    - title: CHIMERA · Collective Heterogeneous Intelligent Morphing Embodied Robotics Alliance
+      date: '2026'
+      detail: >-
+        European doctoral network on antifragile robotics for extreme environments · Project member and doctoral candidate lead
+        at Politecnico di Torino · Six consortium partners · HORIZON-MSCA-2026-DN-01 · Submitted
+    - title: HYDRA · Hyper-decentralized data collection, training, and deployment of data-centric AI models
+      date: '2025'
+      detail: Project member at Politecnico di Torino · 17 consortium partners · HORIZON-CL4-2025-04 · Score 12.50/15.00 · Not funded
+    - title: AI-VDA · AI Visual Detection Automation in Air Traffic Management
+      date: '2023'
+      detail: Project member at Politecnico di Torino · Six consortium partners · HORIZON-SESAR-2023-DES-ER-02 · Score 11.30/15.00 · Not funded

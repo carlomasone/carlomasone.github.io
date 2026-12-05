@@ -1,0 +1,54 @@
+{% assign first_demo = include.demos | first %}
+{% assign image_demos = include.demos | where_exp: 'demo', 'demo.image' %}
+<section class="cm-demo-player" aria-label="{{ include.label | default: 'Research demos' | escape }}" data-research-player>
+  <figure class="cm-demo-figure" id="research-demo-stage">
+    <video
+      id="research-demo-video"
+      {% if first_demo.video %}
+        src="{{ first_demo.video | relative_url }}"
+        poster="{{ first_demo.poster | relative_url }}"
+        aria-label="{{ first_demo.title | escape }} demo"
+      {% else %}
+        hidden
+      {% endif %}
+      aria-describedby="research-demo-caption"
+      preload="metadata"
+      controls
+      muted
+      playsinline
+    ></video>
+    {% if image_demos.size > 0 %}
+      <img class="cm-demo-image" src="{{ first_demo.image | default: first_demo.poster | relative_url }}" alt="{{ first_demo.alt | escape }}" {% unless first_demo.image %}hidden{% endunless %}>
+    {% endif %}
+    <figcaption class="cm-demo-caption" id="research-demo-caption">{{ first_demo.caption | escape }}</figcaption>
+  </figure>
+
+  <div class="cm-demo-playlist" role="group" aria-label="Choose a preview" data-demo-playlist hidden>
+    {% for demo in include.demos %}
+      <button
+        class="cm-demo-choice"
+        type="button"
+        aria-controls="research-demo-stage"
+        aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"
+        {% if demo.video %}
+          data-demo-video="{{ demo.video | relative_url }}"
+          data-demo-poster="{{ demo.poster | relative_url }}"
+        {% else %}
+          data-demo-image="{{ demo.image | relative_url }}"
+          data-demo-alt="{{ demo.alt | escape }}"
+        {% endif %}
+        data-demo-title="{{ demo.title | escape }}"
+        data-demo-caption="{{ demo.caption | escape }}"
+      >
+        <img src="{{ demo.poster | default: demo.image | relative_url }}" alt="" width="90" height="51" decoding="async">
+        <span>
+          <strong>{{ demo.title | escape }}</strong>
+          <small>{{ demo.task | escape }}</small>
+        </span>
+      </button>
+    {% endfor %}
+    {% if image_demos.size > 0 %}
+      <button class="cm-demo-rotation" type="button" data-demo-rotation>Pause rotation</button>
+    {% endif %}
+  </div>
+</section>

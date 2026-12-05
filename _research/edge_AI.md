@@ -1,19 +1,7 @@
 ---
-layout: page
+layout: research-redirect
+redirect: '/research/other-machine-learning/#edge-ai'
+destination_title: Other Machine Learning research
+sitemap: false
 title: Edge AI
-description: Coming soon.
-img: assets/img/research/edge_AI/cover.jpg
-importance: 4
-category: learning
-related_publications: false
 ---
-
-
-Coming soon...
-
-
----
-<h2>Related Publications</h2>
-<div class="publications">
-  {% bibliography -f papers -q @*[keywords~=edge AI]*%}
-</div>

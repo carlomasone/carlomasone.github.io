@@ -1,0 +1,11 @@
+{% comment %}Jekyll Scholar emits a bibliography heading before each year’s list.{% endcomment %}
+{% assign publication_years = include.bibliography | prepend: ' ' | split: '<h2 class="bibliography">' %}
+{{ publication_years | first }}
+{% for group in publication_years offset: 1 %}
+  {% assign year = group | split: '</h2>' | first %}
+  {% assign original_heading = year | append: '</h2>' %}
+  <details class="publication-year" open>
+    <summary><h2>{{ year }}</h2></summary>
+    {{ group | remove_first: original_heading }}
+  </details>
+{% endfor %}

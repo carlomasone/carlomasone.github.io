@@ -1,0 +1,3 @@
+# Skip image conversion in the live-reloading preview.
+imagemagick:
+  enabled: false

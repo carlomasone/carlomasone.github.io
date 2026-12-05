@@ -1,0 +1,110 @@
+phd_students:
+  - name: Davide Sferrazza
+    period: 2024–present
+    institution: Politecnico di Torino
+    image: people/sferrazza.webp
+    details:
+      - ELLIS PhD on explainable AI.
+  - name: Alessandro Marinai
+    period: 2024–present
+    institution: Politecnico di Torino
+    image: people/marinai.webp
+    details:
+      - Industrial PhD on autonomous driving applications, funded by Teoresi.
+  - name: Claudia Cuttano
+    period: 2023–present
+    institution: Politecnico di Torino
+    image: people/cuttano.webp
+    details:
+      - ELLIS PhD on visual and video understanding.
+    internship: Intern at Meta FAIR.
+  - name: Gabriele Rosi
+    period: 2023–present
+    institution: Politecnico di Torino
+    image: people/rosi.webp
+    details:
+      - ELLIS PhD on visual and video understanding.
+
+research_assistants: []
+
+alumni:
+  - name: Riccardo Zaccone
+    period: 2023–2026
+    institution: PhD at Politecnico di Torino
+    image: people/zaccone.jpg
+    thesis: Algorithms and architectures for distributed learning of deep neural networks
+    thesis_url: https://iris.polito.it/handle/11583/3017774
+    position: Post-doc at MBZUAI
+  - name: Gabriele Trivigno
+    period: 2022–2025
+    institution: PhD at Politecnico di Torino
+    image: people/trivigno.jpg
+    thesis: 'Towards robust visual geo-localization: Cross-domain, sequential, and fine-grained approaches for place recognition'
+    thesis_url: https://iris.polito.it/handle/11583/3002976
+    position: Research scientist at Meta FAIR
+  - name: Gabriele Berton
+    period: 2022–2025
+    institution: PhD at Politecnico di Torino
+    image: people/berton.jpg
+    thesis: Towards Scalable and Robust Visual Geo-localization for Real World Applications
+    thesis_url: https://iris.polito.it/handle/11583/3002622
+    position: Research scientist at Google DeepMind
+  - name: Shyam Nandan Rai
+    period: 2022–2025
+    institution: PhD at Politecnico di Torino
+    image: people/rai.jpg
+    thesis: 'From pixels to masks: Toward open-set segmentation'
+    thesis_url: https://iris.polito.it/handle/11583/3002984
+    position: Post-doc at the University of Bamberg
+  - name: Marcos Alfaro Pérez
+    period: 15 Sep–15 Dec 2025
+    institution: University of Elche
+    image: people/alfaro.webp
+    position: Visiting PhD student
+  - name: Antonio Tavera
+    period: 2020–2023
+    institution: PhD at Politecnico di Torino
+    image: people/tavera.jpg
+    thesis: Learn to Generalize and Adapt across Domains in Semantic Segmentation
+    thesis_url: https://iris.polito.it/handle/11583/2979900
+    position: CEO at Focoos AI
+  - name: Christian Schenk
+    period: 2014–2019
+    institution: PhD at University of Stuttgart and Max Planck Institute for Biological Cybernetics
+    image: people/schenk.jpg
+    thesis: 'Modelling and control of a cable-driven parallel robot: methods for vibration reduction and motion quality improvement'
+    thesis_url: https://elib.uni-stuttgart.de/handle/11682/10697
+    position: Development Engineer at Bosch Rexroth AG
+
+theses:
+  - Antonio Tavera
+  - Emanuele Alberti
+  - Stefano Zamboni
+  - Gabriele Berton
+  - Valerio Paolicelli
+  - Gabriele Trivigno
+  - Riccardo Mereu
+  - Emanuele Munafò
+  - Matteo Gambino
+  - Leonardo Rolandi
+  - Mattia Dutto
+  - Juan Manuel Aragon Armas
+  - Emanuele Pinna
+  - Sara Montese
+  - Gianluca Guzzetta
+  - Valerio Gallo
+  - Enrico Chiavassa
+  - Simone Carena
+  - Giovanni Barbarani
+  - Pablo Torasso
+  - Lorenzo Sibille
+  - Davide Sferrazza
+  - Andrea Pani
+  - Francesco Gaza
+  - Marco Donnarumma
+  - Arda Eren Dogru
+  - Nicholas Berardo
+  - Carolina Cechina
+  - Matteo Savina
+  - Guglielmo Pandolfino
+  - Mario De Paola

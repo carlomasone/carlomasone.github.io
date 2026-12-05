@@ -1,0 +1,29 @@
+<ul class="cm-team-grid" role="list">
+  {% for person in include.people %}
+    <li class="cm-person">
+      {% if person.image %}
+        <figure class="cm-portrait cm-team-portrait">
+          <img src="{{ person.image | prepend: '/assets/img/' | relative_url }}" alt="" width="64" height="64" loading="lazy" decoding="async">
+        </figure>
+      {% endif %}
+      <div>
+        <p class="cm-person-name"><strong>{{ person.name | escape }}</strong></p>
+        {% if person.position %}<p class="cm-person-position">{{ person.position | escape }}</p>{% endif %}
+        {% if person.period or person.institution %}
+          <p>{{ person.period | escape }}{% if person.period and person.institution %} · {% endif %}{{ person.institution | escape }}</p>
+        {% endif %}
+        {% for detail in person.details %}<p>{{ detail | escape }}</p>{% endfor %}
+        {% if person.internship %}<p class="cm-person-position">{{ person.internship | escape }}</p>{% endif %}
+        {% if person.thesis %}
+          <p class="cm-person-thesis">
+            {% if person.thesis_url %}
+              <a href="{{ person.thesis_url | escape }}">{{ person.thesis | escape }}</a>
+            {% else %}
+              {{ person.thesis | escape }}
+            {% endif %}
+          </p>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

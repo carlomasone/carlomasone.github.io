@@ -597,15 +597,6 @@ footer.sticky-bottom {
   }
 }
 
-// Distill
-
-.distill {
-  a:hover {
-    border-bottom-color: var(--global-theme-color);
-    text-decoration: none;
-  }
-}
-
 // Projects
 
 .projects {
@@ -674,6 +665,116 @@ footer.sticky-bottom {
     text-align: right;
   }
 
+  .publication-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .publication-counts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.375rem 1.5rem;
+    margin: 0;
+    font-size: 0.875rem;
+
+    span {
+      color: var(--global-text-color-light);
+    }
+
+    strong {
+      color: var(--global-theme-color);
+      font-size: 1.125rem;
+      font-variant-numeric: tabular-nums;
+    }
+  }
+
+  .publication-filters:not([hidden]) {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+
+    .publication-filter-field {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    label {
+      margin: 0;
+    }
+
+    select {
+      max-width: 100%;
+      padding: 0.375rem 0.5rem;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 0.375rem;
+      background-color: var(--global-card-bg-color);
+      color: var(--global-text-color);
+      font: inherit;
+
+      &:focus-visible {
+        outline: 2px solid var(--global-theme-color);
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  .publication-filter-status {
+    color: var(--global-text-color-light);
+  }
+
+  .publication-year {
+    border-top: 1px solid var(--global-divider-color);
+
+    > summary {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.875rem;
+      padding: 1rem 0.25rem;
+      color: var(--global-text-color-light);
+      cursor: pointer;
+      list-style: none;
+
+      &::-webkit-details-marker {
+        display: none;
+      }
+
+      h2 {
+        color: inherit;
+        margin: 0;
+      }
+
+      &::after {
+        content: "";
+        width: 0.5rem;
+        height: 0.5rem;
+        border: solid currentColor;
+        border-width: 0 1px 1px 0;
+        transform: rotate(-45deg);
+      }
+
+      &:hover {
+        color: var(--global-text-color);
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--global-theme-color);
+        outline-offset: -2px;
+      }
+    }
+
+    &[open] > summary::after {
+      transform: rotate(45deg);
+    }
+  }
+
   ol.bibliography {
     list-style: none;
     padding: 0;
@@ -683,6 +784,16 @@ footer.sticky-bottom {
       margin-bottom: 1rem;
 
       .preview {
+      }
+
+      .publication-preview-placeholder {
+        display: grid;
+        place-items: center;
+        aspect-ratio: 8 / 5;
+        border: 1px solid var(--global-divider-color);
+        background-color: var(--global-code-bg-color);
+        color: var(--global-text-color-light);
+        font-size: 1.375rem;
       }
 
       .abbr {
@@ -708,8 +819,65 @@ footer.sticky-bottom {
         }
       }
 
-      .title {
-        font-weight: bolder;
+      .publication-summary {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.625rem;
+      }
+
+      .publication-details {
+        flex: 1;
+        min-width: 0;
+
+        .title {
+          font-weight: bolder;
+        }
+      }
+
+      .publication-award-group {
+        display: grid;
+        justify-items: end;
+        gap: 0.25rem;
+        flex: none;
+        max-width: min(36%, 11rem);
+      }
+
+      .publication-award {
+        display: inline-flex;
+        align-items: center;
+        min-height: 1.5rem;
+        padding: 0.1875rem 0.625rem;
+        border-radius: 999px;
+        background: linear-gradient(155deg, #bf8838 0%, #eac065 27%, #fff0b0 44%, #f2cd72 58%, #ca983f 100%);
+        box-shadow: inset 0 1px 0 rgba(255, 249, 211, 0.6), inset 0 -1px 0 rgba(121, 78, 9, 0.35);
+        color: #281906;
+        font-size: 0.75rem;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      .publication-award-note {
+        color: var(--global-text-color-light);
+        font-size: 0.75rem;
+        line-height: 1.35;
+        text-align: right;
+        overflow-wrap: anywhere;
+
+        p {
+          margin: 0;
+        }
+      }
+
+      .author,
+      .periodical,
+      .abstract.hidden {
+        font-size: 0.75rem;
+      }
+
+      .author,
+      .periodical {
+        color: var(--global-text-color-light);
+        line-height: 1.45;
       }
 
       .author {
@@ -723,8 +891,12 @@ footer.sticky-bottom {
         }
 
         > em {
-          border-bottom: 1px solid;
+          color: var(--global-text-color);
           font-style: normal;
+          font-weight: 700;
+          text-decoration: underline 2px var(--global-theme-color);
+          text-underline-offset: 0.18em;
+          text-decoration-skip-ink: none;
         }
 
         > span.more-authors {
@@ -740,36 +912,28 @@ footer.sticky-bottom {
       }
 
       .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.375rem;
+
         a.btn {
-          color: var(--global-text-color);
-          border: 1px solid var(--global-text-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
-          padding-top: 0.25rem;
-          padding-bottom: 0.25rem;
-          margin-left: 0;
+          display: inline-flex;
+          align-items: center;
+          min-height: 1.625rem;
+          margin: 0.375rem 0 0;
+          padding: 0.1875rem 0.625rem;
+          border: 1px solid #7956f1;
+          border-radius: 999px;
+          background-color: #4b18d9;
+          color: $white-color;
+          font-size: 0.75rem;
+          font-weight: 500;
+          line-height: 1.2;
+          text-transform: none;
 
           &:hover {
-            color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
-          }
-        }
-        a.award.btn {
-          border-color: var(--global-highlight-color);
-        }
-      }
-
-      .badges {
-        padding-bottom: 0.5rem;
-        span {
-          display: inline-block;
-          color: $black-color;
-          height: 100%;
-          padding-right: 0.5rem;
-          vertical-align: middle;
-
-          &:hover {
-            text-decoration: underline;
+            background-color: #5b2ee0;
+            color: $white-color;
           }
         }
       }
@@ -813,12 +977,6 @@ footer.sticky-bottom {
       div.abstract.hidden.open {
         border-color: var(--global-text-color);
       }
-    }
-    div.award.hidden {
-      border: dashed 1px var(--global-bg-color);
-    }
-    div.award.hidden.open {
-      border-color: var(--global-highlight-color);
     }
   }
 }
@@ -1093,34 +1251,6 @@ nav[data-toggle="toc"] {
   z-index: 1;
 }
 
-.echarts {
-  height: 400px;
-  width: 100%;
-}
-
-.map {
-  height: 400px;
-  width: 100%;
-}
-
-swiper-container {
-  --swiper-navigation-color: var(--global-theme-color);
-  --swiper-pagination-color: var(--global-theme-color);
-  --swiper-pagination-bullet-inactive-color: var(--global-text-color);
-}
-
-.ps-root {
-  .ps-algorithm {
-    margin: 0.8em 0;
-    border-top: 3px solid var(--global-text-color);
-    border-bottom: 2px solid var(--global-text-color);
-  }
-
-  .ps-algorithm.with-caption > .ps-line:first-child {
-    border-bottom: 2px solid var(--global-text-color);
-  }
-}
-
 // Ninja Keys
 // for more options, check https://github.com/ssleptsov/ninja-keys?tab=readme-ov-file#css-variables
 ninja-keys {
@@ -1136,119 +1266,6 @@ ninja-keys::part(ninja-input) {
 
 ninja-keys::part(ninja-input-wrapper) {
   background: var(--global-bg-color);
-}
-
-// newsletter
-.newsletter-form-container {
-  margin-bottom: 20px;
-}
-
-.newsletter-form {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  width: 100%;
-}
-
-.newsletter-form-input,
-.bibsearch-form-input {
-  color: var(--global-newsletter-text-color);
-  background: var(--global-newsletter-bg-color);
-  border: 1px solid var(--global-newsletter-text-color);
-  outline: none;
-  margin: 0px 10px 0px 0px;
-  width: 100%;
-  max-width: 350px;
-  min-width: 100px;
-  box-sizing: border-box;
-  box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px;
-  border-radius: 6px;
-  padding: 8px 12px;
-}
-
-.newsletter-form-input:focus {
-  border-color: var(--global-theme-color) !important;
-}
-
-.newsletter-form-button {
-  background: var(--global-theme-color);
-  color: var(--global-bg-color);
-  display: flex;
-  width: min-content;
-  max-width: 200px;
-  white-space: nowrap;
-  height: 38px;
-  align-items: center;
-  flex-direction: row;
-  padding: 9px 17px;
-  box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px;
-  border-radius: 6px;
-  text-align: center;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 20px;
-  border: none;
-  cursor: pointer;
-}
-
-.newsletter-loading-button {
-  background: var(--global-theme-color);
-  color: var(--global-bg-color);
-  display: none;
-  width: min-content;
-  max-width: 300px;
-  white-space: nowrap;
-  height: 38px;
-  align-items: center;
-  flex-direction: row;
-  padding: 9px 17px;
-  box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px;
-  border-radius: 6px;
-  text-align: center;
-  font-style: normal;
-  font-weight: 500;
-  line-height: 20px;
-  border: none;
-  cursor: pointer;
-  margin-right: 20px;
-}
-
-.newsletter-success {
-  color: var(--global-text-color);
-  display: none;
-  align-items: center;
-  width: 100%;
-}
-
-.newsletter-error {
-  color: var(--global-theme-color);
-  display: none;
-  align-items: center;
-  width: 100%;
-}
-
-.newsletter-back-button {
-  color: var(--global-theme-color);
-  margin: 10px auto;
-  text-align: center;
-  display: none;
-  background: transparent;
-  border: none;
-  cursor: pointer;
-}
-
-@media (max-width: 575px) {
-  .newsletter-form-input,
-  .newsletter-form-button,
-  .newsletter-loading-button,
-  .newsletter-success,
-  .newsletter-error {
-    font-size: 16px !important;
-  }
-  .newsletter-form-container {
-    margin-right: 20px;
-    margin-left: 20px;
-  }
 }
 
 // popover is used for annotation in bib.liquid
@@ -1288,10 +1305,4 @@ ninja-keys::part(ninja-input-wrapper) {
   .arrow:before {
     border-bottom-color: var(--global-divider-color);
   }
-}
-
-// highlight-search-term
-::highlight(search) {
-  background-color: var(--global-theme-color);
-  color: var(--global-text-color);
 }

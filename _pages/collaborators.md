@@ -3,6 +3,7 @@ layout: page
 permalink: /collaborators/
 title: Collaborators
 description: Researchers with whom I collaborated
+nav_section: /team/
 nav: false
 horizontal: false
 related_publications: false

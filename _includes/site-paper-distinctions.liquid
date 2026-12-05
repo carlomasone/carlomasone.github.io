@@ -1,0 +1,19 @@
+{% assign distinctions = include.entries | group_by_exp: 'award', "award.title | append: ' · ' | append: award.awarder" %}
+<ul class="cm-entry-list cm-timeline">
+  {% for distinction in distinctions %}
+    {% assign years = distinction.items | group_by: 'date' | sort: 'name' | reverse %}
+    <li>
+      <span class="cm-venue">{% if years.size > 1 %}various{% else %}{{ years.first.name | escape }}{% endif %}</span>
+      <div>
+        <h4>{% if distinction.size > 1 %}{{ distinction.size }}x {% endif %}{{ distinction.name | escape }}</h4>
+        <ul class="cm-timeline-details">
+          {% for year in years %}
+            {% for award in year.items %}
+              <li>{% if years.size > 1 %}{{ year.name | escape }} · {% endif %}<strong class="cm-paper-title">{{ award.summary | escape }}</strong></li>
+            {% endfor %}
+          {% endfor %}
+        </ul>
+      </div>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,14 @@
+<div class="cm-profile">
+  <figure class="cm-portrait">
+    <img src="{{ '/assets/img/home/portrait.webp' | relative_url }}" width="440" height="550" alt="{{ site.first_name }} {{ site.last_name }}" fetchpriority="high">
+  </figure>
+  <nav class="cm-profile-links" aria-label="Profile and contact links">
+    {% if site.linkedin_username %}
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a>
+    {% endif %}
+    {% if site.scholar_userid %}
+      <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i> Scholar</a>
+    {% endif %}
+    {% include site-email-link.liquid %}
+  </nav>
+</div>

@@ -1,0 +1,10 @@
+{% assign news_entry = include.item %}
+{% if news_entry.standalone == false %}
+  <div class="cm-news-summary">{{ news_entry.content | emojify }}</div>
+{% else %}
+  {% assign summary = news_entry.description | default: news_entry.excerpt | default: news_entry.content | strip_html | strip | truncatewords: 36 %}
+  {% if summary != '' %}<p class="cm-news-summary">{{ summary | escape_once | emojify }}</p>{% endif %}
+  {% if news_entry.url %}
+    <a class="cm-news-read-more" href="{{ news_entry.url | relative_url | escape }}" aria-label="Read more about {{ news_entry.title | escape }}">Read more</a>
+  {% endif %}
+{% endif %}

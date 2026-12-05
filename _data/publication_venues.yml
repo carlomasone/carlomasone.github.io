@@ -1,0 +1,33 @@
+short_names:
+  Advances in Neural Information Processing Systems: NeurIPS
+  British Machine Vision Conference: BMVC
+  Cable-Driven Parallel Robots: CableCon
+  DAGM German Conference on Pattern Recognition: GCPR
+  Driving Simulation Conference: DSC
+  European Conference on Computer Vision (ECCV): ECCV
+  Frontiers in Computer Science: Front. Comput. Sci.
+  Frontiers in Robotics and AI: Front. Robot. AI
+  IEEE Access: IEEE Access
+  IEEE International Conference on Information and Automation (ICIA): ICIA
+  IEEE International Conference on Robotics and Automation (ICRA): ICRA
+  IEEE Robotics and Automation Letters: RA-L
+  IEEE Transactions on Pattern Analysis and Machine Intelligence: TPAMI
+  IEEE Winter Conference on Applications of Computer Vision (WACV): WACV
+  IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR): CVPR
+  IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings (CVPR-F): CVPR-F
+  IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW): CVPRW
+  IEEE/CVF International Conference on Computer Vision (ICCV): ICCV
+  IEEE/CVF International Conference on Computer Vision Workshops (ICCVW): ICCVW
+  IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS): IROS
+  International Conference on Image Analysis and Processing (ICIAP): ICIAP
+  International Conference on Machine Learning (ICML): ICML
+  Journal of Intelligent & Robotic Systems: J. Intell. Robot. Syst.
+  Machine Learning: Mach. Learn.
+  Proceedings of the I-RIM 2021 Conference: I-RIM
+  The International Journal of Robotics Research: IJRR
+  Transactions on Machine Learning Research: TMLR
+  2015 19th International Conference on System Theory, Control and Computing (ICSTCC): ICSTCC
+
+# Use the event year when it differs from the bibliography's publication year.
+event_years:
+  Rai-2026-roadobstacle: '2025'

@@ -1,0 +1,78 @@
+- title: Editorial and Committee Service
+  entries:
+    - title: Associate Editor · Elsevier Pattern Recognition
+      dateLabel: '2024–present'
+    - title: Associate Editor · IEEE Robotics and Automation Letters (RA-L)
+      dateLabel: '2022–present'
+    - title: Area Chair · CVPR 2027
+      dateLabel: '2026–2027'
+    - title: Area Chair · ECCV 2026
+      date: '2026'
+    - title: 3x Area Chair · WACV
+      dateLabel: various
+      detail: '2024, 2025, 2026'
+    - title: Conference and journal reviewing
+      dateLabel: 'Since 2010'
+      detail: >-
+        Conferences include RSS, ICRA, IROS, CVPR, ICCV, ECCV, ICPR, BMVC, AIM, WACV, ECML-PKDD, and HRI.
+        Journals include IEEE RA-L, IEEE RA-M, IEEE Transactions on Image Processing, IEEE Transactions on Robotics,
+        IEEE Access, Sensors, and Communications Engineering.
+
+- title: Organization of Scientific Events
+  entries:
+    - title: Co-organizer · Workshop on Adjustable Autonomy and Physical Embodied Intelligence
+      date: '2024'
+      detail: 27th ECAI · Santiago de Compostela, Spain · 19–24 October 2024
+    - title: Co-organizer · Workshop on Learning Meets Model-based Methods for Manipulation and Grasping
+      date: '2023'
+      detail: IROS 2023 · Detroit, United States · 1–5 October 2023
+    - title: 'Co-organizer · Workshop on Adapting to Change: Reliable Multimodal Learning Across Domains'
+      date: '2023'
+      detail: ECML-PKDD 2023 · Turin, Italy · 18–22 September 2023
+    - title: Lead Organizer · VW Group AI Workshop 2019.1
+      date: '2019'
+      detail: Italdesign, Turin, Italy · Global workshop for Volkswagen Group AI researchers with over 100 participants
+
+- title: Jury Duties
+  entries:
+    - title: M.Sc. thesis defense jury · Nazir Nayal
+      date: '2023'
+      detail: Koç University & İş Bankası AI (KUIS AI) Center
+
+- title: Expert Evaluator for Competitive Grants
+  entries:
+    - title: Scientific Evaluator · Czech Science Foundation
+      date: '2025'
+      detail: Evaluated project proposals for the Standard GACR grant program
+
+- title: Ph.D. Evaluation Committees
+  entries:
+    - title: Ph.D. Reviewer · Ziren Gong
+      date: '2026'
+      detail: University of Bologna · Italy
+    - title: Ph.D. Examiner · Benjamin Ramtoula
+      date: '2026'
+      detail: University of Oxford · United Kingdom
+    - title: Ph.D. Reviewer · Helen Carson
+      date: '2026'
+      detail: Queensland University of Technology, Centre for Robotics · Australia
+    - title: Examiner · National Ph.D. in AI
+      dateLabel: '2025, 2026'
+      detail: Annual evaluation committees · Italy
+
+- title: Institutional Service
+  entries:
+    - title: Pre-screening Evaluator · ELLIS Ph.D. program
+      dateLabel: '2021, 2025, 2026'
+    - title: Invited Member · Collegio di Ingegneria Elettronica, delle Telecomunicazioni e Fisica
+      dateLabel: 'Since 2022'
+      detail: Politecnico di Torino
+    - title: Invited Member · Collegio di Ingegneria Gestionale e della Produzione
+      dateLabel: 'Since 2022'
+      detail: Politecnico di Torino
+    - title: Invited Member · Collegio di Ingegneria Matematica
+      dateLabel: 'Since 2024'
+      detail: Politecnico di Torino
+    - title: Jury member · Engineer Days with Italdesign
+      date: '2020'
+      detail: Politecnico di Torino

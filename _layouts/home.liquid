@@ -1,0 +1,33 @@
+---
+layout: default
+---
+<section class="cm-hero" aria-labelledby="home-title">
+  <div class="cm-intro">
+    <p class="cm-affiliations">
+      <a href="https://vandal.polito.it/">VANDAL Lab</a> <span aria-hidden="true">·</span>
+      <a href="https://ellis.eu/members/members-list">ELLIS</a>
+    </p>
+    <h1 id="home-title">{{ site.first_name }} {{ site.last_name }}</h1>
+    <p class="cm-role">{{ site.position }}, {{ site.institution }}</p>
+    <div class="cm-summary">{{ page.intro | markdownify }}</div>
+  </div>
+  {% include site-profile.liquid %}
+</section>
+
+<section class="cm-home-research" aria-label="Research">
+  {% for direction in site.data.research_directions %}
+    <article class="cm-direction" aria-labelledby="home-{{ direction.id }}">
+      <img class="cm-direction-image{% if direction.image_fit == 'contain' %} cm-research-image-contain{% endif %}" src="{{ direction.image | relative_url }}" width="{{ direction.image_width }}" height="{{ direction.image_height }}" alt="{{ direction.image_alt | escape }}" loading="lazy" decoding="async">
+      <div class="cm-direction-copy">
+        <h2 id="home-{{ direction.id }}">{{ direction.title }}</h2>
+        <p>{{ direction.home_description | default: direction.description }}</p>
+        <a class="cm-home-link" href="{{ '/research/' | relative_url }}#{{ direction.id }}" aria-label="Read more about {{ direction.title | escape }}">Read more</a>
+      </div>
+    </article>
+  {% endfor %}
+</section>
+
+<section class="cm-home-news" aria-labelledby="home-news-title">
+  <h2 id="home-news-title">Latest news</h2>
+  {% include site-news.liquid limit=10 %}
+</section>

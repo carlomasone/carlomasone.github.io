@@ -1,0 +1,30 @@
+<aside class="cm-rail">
+  <div class="cm-rail-inner">
+    <div class="cm-rail-heading">
+      <a class="cm-brand" href="{{ '/' | relative_url }}" aria-label="{{ site.first_name }} {{ site.last_name }}, home">
+        <span class="cm-monogram" aria-hidden="true">{{ site.first_name | slice: 0 }}{{ site.last_name | slice: 0 }}</span>
+      </a>
+      <p class="cm-location">{{ site.location | escape }}</p>
+      {% if site.enable_darkmode %}
+        <label class="cm-theme">
+          <input class="cm-theme-input" id="site-light-mode" type="checkbox" role="switch">
+          <span>Light mode</span>
+        </label>
+      {% endif %}
+    </div>
+    <nav class="cm-nav" aria-label="Main navigation">
+      {% for link in site.data.navigation %}
+        {% assign route_size = link.url | size %}
+        {% assign page_prefix = page.url | slice: 0, route_size %}
+        <a
+          href="{{ link.url | relative_url }}"
+          {% if page.url == link.url %}
+            aria-current="page"
+          {% elsif page.nav_section == link.url or link.url != '/' and page_prefix == link.url %}
+            class="cm-current"
+          {% endif %}
+        >{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</aside>

@@ -1,0 +1,31 @@
+- id: spatial-intelligence
+  category: spatial intelligence
+  title: Visual and spatial understanding
+  detail_url: /research/visual-and-spatial-understanding/
+  description: I study how machines recognize places, locate observations in space, and distinguish the fine details that matter for scene understanding.
+  home_description: >-
+    Embodied agents demand a comprehensive suite of visual and spatial reasoning capabilities in order to operate autonomously.
+    We develop methods to provide these capabilities and use them to predict how the world evolves.
+  image: /assets/img/home/meshvpr-cover.gif
+  image_width: 512
+  image_height: 288
+  image_alt: MeshVPR uses a query photo to find a San Francisco street in a 3D map.
+  image_fit: contain
+- id: continuous-multi-modal-neural-networks
+  category: continuous neural networks
+  title: Continuous neural networks
+  detail_url: /research/continuous-neural-networks/
+  description: As the world is largely continuous, we investigate how to design neural networks that can natively process continuous signals and produce continuous outputs that can be sampled at different resolutions.
+  image: /assets/img/home/continuous-neural-networks.gif
+  image_width: 576
+  image_height: 360
+  image_alt: Curved arrows trace coordinate queries from a 32 × 32 image as the 256 × 256 reconstruction fills in.
+- id: multi-modal-learning-and-representations
+  category: multi-modal learning and representations
+  title: Multi-modal intelligence
+  detail_url: /research/multi-modal-intelligence/
+  description: As the world around us exposes signals from multiple modalities, we investigate how information from different sources can be effectively integrated. We are interested in understanding the nuances of these different representations and creating methods that can exploit them jointly.
+  image: /assets/img/home/samwise-cover.gif
+  image_width: 512
+  image_height: 320
+  image_alt: Four text prompts guide SAMWISE to segment different objects in the same video.
