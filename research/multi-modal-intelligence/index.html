@@ -1,0 +1,280 @@
+<!DOCTYPE html> <html lang="en" data-design="navy" data-theme="dark" data-default-theme="dark"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Multi-modal intelligence | Carlo Masone </title> <meta name="author" content="Carlo Masone"> <meta name="description" content="Research on learning and combining representations across language, images, video, and geometry."> <meta name="keywords" content="Carlo Masone, spatial intelligence, computer vision, machine learning, robotics"> <link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04"> <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="/assets/css/academicons.min.css?f0b7046b84e425c55f3463ac249818f5"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/my_icon.png?dd27a82351df81a65f9fc1dac22bddb7"> <link rel="stylesheet" href="/assets/css/main.css?adfb533296bed296911c7acab39785d2"> <link rel="stylesheet" href="/assets/css/navy.css?e2a0d546aa77a37f930bfef4187e468c"> <script defer src="/assets/js/spotlight.js?907f97dc7bf825aad4ab1bdab7d89ae7"></script> <script defer src="/assets/js/lattice-transition.js?b43fea4598d9dc0e1edf23fd281cea8e"></script> <link rel="canonical" href="https://cmas1.github.io/research/multi-modal-intelligence/"> <script src="/assets/js/theme.js?8cbb1925be327adac0d20186420ca450"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="cm-shell cm-spotlight-page"> <div class="cm-spotlight" aria-hidden="true"></div> <a class="cm-skip" href="#main-content">Skip to content</a> <div class="cm-layout"> <aside class="cm-rail"> <div class="cm-rail-inner"> <div class="cm-rail-heading"> <a class="cm-brand" href="/" aria-label="Carlo Masone, home"> <span class="cm-monogram" aria-hidden="true">CM</span> </a> <p class="cm-location">Turin, Italy</p> <label class="cm-theme"> <input class="cm-theme-input" id="site-light-mode" type="checkbox" role="switch"> <span>Light mode</span> </label> </div> <nav class="cm-nav" aria-label="Main navigation"> <a href="/">Home</a> <a href="/about/">About Me</a> <a href="/research/" class="cm-current">Research</a> <a href="/team/">Team</a> <a href="/openings/">Openings</a> <a href="/news/">News</a> <a href="/publications/">Publications</a> </nav> </div> </aside> <div class="cm-content"> <div class="cm-inner"> <main id="main-content" class="cm-standard" tabindex="-1"> <article class="cm-research-detail"> <header class="post-header"> <h1 class="post-title">Multi-modal intelligence</h1> </header> <section class="cm-demo-player" aria-label="Research demos" data-research-player=""> <figure class="cm-demo-figure" id="research-demo-stage"> <video id="research-demo-video" src="/assets/video/multi-modal-intelligence/samwise.mp4" poster="/assets/video/multi-modal-intelligence/samwise.webp" aria-label="SAMWISE demo" aria-describedby="research-demo-caption" preload="metadata" controls="" muted="" playsinline=""></video> <img class="cm-demo-image" src="/assets/video/multi-modal-intelligence/samwise.webp" alt="" hidden=""> <figcaption class="cm-demo-caption" id="research-demo-caption">Four text prompts guide SAMWISE to segment and track different targets in the same video.</figcaption> </figure> <div class="cm-demo-playlist" role="group" aria-label="Choose a preview" data-demo-playlist="" hidden=""> <button class="cm-demo-choice" type="button" aria-controls="research-demo-stage" aria-pressed="true" data-demo-video="/assets/video/multi-modal-intelligence/samwise.mp4" data-demo-poster="/assets/video/multi-modal-intelligence/samwise.webp" data-demo-title="SAMWISE" data-demo-caption="Four text prompts guide SAMWISE to segment and track different targets in the same video."> <img src="/assets/video/multi-modal-intelligence/samwise.webp" alt="" width="90" height="51" decoding="async"> <span> <strong>SAMWISE</strong> <small>Text-guided video segmentation</small> </span> </button> <button class="cm-demo-choice" type="button" aria-controls="research-demo-stage" aria-pressed="false" data-demo-image="/assets/img/research/multi-modal-intelligence/prada-method.png" data-demo-alt="PrAda architecture showing how its class prototypes and text embeddings contribute to the final segmentation." data-demo-title="PrAda" data-demo-caption="PrAda combines visual prototypes learned from a few examples with text-based scores to adapt segmentation to new domains."> <img src="/assets/img/research/multi-modal-intelligence/prada-method.png" alt="" width="90" height="51" decoding="async"> <span> <strong>PrAda</strong> <small>Few-shot visual adaptation</small> </span> </button> <button class="cm-demo-choice" type="button" aria-controls="research-demo-stage" aria-pressed="false" data-demo-image="/assets/img/publication_preview/Dogru-2027-sage.png" data-demo-alt="SAGE architecture with a shared vision backbone and three prediction heads for semantic segmentation, surface normals, and depth." data-demo-title="SAGE" data-demo-caption="SAGE predicts semantic segmentation, surface normals, and depth from a single RGB image."> <img src="/assets/img/publication_preview/Dogru-2027-sage.png" alt="" width="90" height="51" decoding="async"> <span> <strong>SAGE</strong> <small>Semantics and geometry</small> </span> </button> <button class="cm-demo-choice" type="button" aria-controls="research-demo-stage" aria-pressed="false" data-demo-image="/assets/img/research/fine_grained_visual/idda_modalities.jpg" data-demo-alt="The same simulated street shown as a color image, a semantic segmentation mask, and a grayscale depth map." data-demo-title="IDDA" data-demo-caption="IDDA provides aligned RGB images, depth maps, and semantic labels for simulated driving scenes."> <img src="/assets/img/research/fine_grained_visual/idda_modalities.jpg" alt="" width="90" height="51" decoding="async"> <span> <strong>IDDA</strong> <small>Aligned appearance and depth</small> </span> </button> <button class="cm-demo-rotation" type="button" data-demo-rotation="">Pause rotation</button> </div> </section> <section class="cm-section cm-research-overview" id="overview" aria-labelledby="multimodal-overview-heading"> <h2 id="multimodal-overview-heading">Research overview</h2> <p>Images and video capture how a scene looks and changes. Language can specify what matters for a task, while depth and 3D representations describe how the scene is laid out. We study how to learn representations that align these signals and preserve the details each one contributes.</p> <p>These representations let us ask questions across modalities, such as which object in a video matches a description or where a photograph fits into a 3D map. We also study how models can transfer what they learn to unfamiliar environments and tasks with only a few examples.</p> </section> <section class="cm-section" id="research-tasks" aria-labelledby="multimodal-tasks-heading"> <h2 id="multimodal-tasks-heading">Research tasks</h2> <div class="cm-research-tasks"> <div> <h3>Vision and language</h3> <p>We use natural-language descriptions to identify objects in images and track them through video. We also study how to adapt text-prompted segmentation models to specialized environments using a handful of visual examples.</p> </div> <div> <h3>Appearance and geometry</h3> <p>We relate camera images to 3D representations for visual localization and learn shared features for predicting scene semantics, depth, and surface normals.</p> </div> <div> <h3>Multi-modal datasets</h3> <p>We use aligned observations and annotations to study what different signals contribute. In simulated driving scenes, for example, we can compare appearance, depth, and semantic labels across weather conditions and viewpoints.</p> </div> <div> <h3>Interpretable video understanding</h3> <p>We study how road video, driver gaze, and language can help explain why a driver is likely to take an upcoming action.</p> </div> </div> </section> <section class="cm-section" id="related-publications" aria-labelledby="multimodal-publications-heading"> <h2 id="multimodal-publications-heading">Related publications</h2> <div class="publications"> <h2 class="bibliography">2027</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100" style="background-color:#b947f3"> <div>Journal</div> </abbr> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publication_preview/Dogru-2027-sage-480.webp 480w,/assets/img/publication_preview/Dogru-2027-sage-800.webp 800w,/assets/img/publication_preview/Dogru-2027-sage-1400.webp 1400w," sizes="200px" type="image/webp"></source> <img src="/assets/img/publication_preview/Dogru-2027-sage.png" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Figure from SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding" data-zoomable="" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"> </picture> </figure> </div> <div id="Dogru-2027-sage" class="publication-entry col-sm-8" data-publication-type="Journal"> <div class="publication-summary"> <div class="publication-details"> <div class="title">SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding</div> <div class="author"> Arda Eren Dogru, Gabriele Rosi, Fabio Cermelli, and <em>Carlo Masone</em> </div> <div class="periodical"> <em title="IEEE Robotics and Automation Letters">RA-L</em> </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://doi.org/10.1109/LRA.2026.3753866" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Paper</a> </div> </div> </div> <div class="abstract hidden"> <p>Autonomous robots require real-time, multi-task scene understanding from raw sensor data, yet existing models demand large annotated datasets and full retraining whenever the deployment environment changes. We introduce a new few-shot multi-task scene understanding setting in which a single model is adapted to a new environment from a handful of annotated images, and propose SAGE, a few-shot adaptive model designed for this setting. SAGE jointly predicts semantic segmentation, depth, and surface normals from a single RGB image through a shared query-based architecture with task-specific decoding heads and the segmentation head classifying queries against CLIP text embeddings of the target classes. The model is first pre-trained on Hypersim, a large-scale photorealistic synthetic dataset, to acquire a general semantic-geometric representation, and then adapted to a target environment efficiently via LoRA, updating only a small subset of weights while preserving the jointly learned representations. Experiments on NYU Depth v2, Cityscapes, DIODE, KITTI and VKITTI2 show that SAGE adapts across all three tasks with as few as 24 annotated images, matching or surpassing state-of-the-art methods trained with substantially more data.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Dogru-2027-sage</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Dogru, Arda Eren and Rosi, Gabriele and Cermelli, Fabio and Masone, Carlo}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{SAGE}: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{IEEE Robotics and Automation Letters}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2027}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{12}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{1}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{582--589}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/LRA.2026.3753866}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{spatial intelligence, multi-modal intelligence}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2026</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100" style="background-color:#00bc77"> <div>Conference</div> </abbr> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publication_preview/Rosi-2026-prada-480.webp 480w,/assets/img/publication_preview/Rosi-2026-prada-800.webp 800w,/assets/img/publication_preview/Rosi-2026-prada-1400.webp 1400w," sizes="200px" type="image/webp"></source> <img src="/assets/img/publication_preview/Rosi-2026-prada.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Figure from PrAda: Few-Shot Visual Adaptation for Text-Prompted Segmentation" data-zoomable="" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"> </picture> </figure> </div> <div id="Rosi-2026-prada" class="publication-entry col-sm-8" data-publication-type="Conference"> <div class="publication-summary"> <div class="publication-details"> <div class="title">PrAda: Few-Shot Visual Adaptation for Text-Prompted Segmentation</div> <div class="author"> Gabriele Rosi, Fabio Cermelli, <em>Carlo Masone</em>, and Barbara Caputo </div> <div class="periodical"> <em title="IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings (CVPR-F)">CVPR-F'26</em> </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a> <a href="https://arxiv.org/abs/2605.19623" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://openaccess.thecvf.com/content/CVPR2026F/html/Rosi_PrAda_Few-Shot_Visual_Adaptation_for_Text-Prompted_Segmentation_CVPRF_2026_paper.html" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Paper</a> <a href="https://github.com/FocoosAI/PrAda" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> </div> </div> </div> <div class="abstract hidden"> <p>Segmenting images is critical for visual understanding but demands extensive pixel-level annotations. Foundational models have enabled new paradigms for predicting new classes guided by textual prompts, without annotations from the target domain. Yet, on specialized target domains, far from the original pre-training, their performance degrades. We study the errors of existing methods under such domain-shift, finding that misclassification rather than mask generation is the main culprit. To address this, we introduce the novel problem of Few-Shot Visual Adaptation for text-prompted Segmentation. This kind of adaptation has been largely studied for image classification, but it remains unexplored for segmentation. We tackle this task with Prototype Adaptation (PrAda), a novel, parameter-efficient method that adapts a frozen text-prompted segmentation model. Our approach learns class-specific prototypes by combining fine-grained pixel features and high-level transformer representations, which are then fused with the original text-based predictions through a learned importance factor. This preserves the model's zero-shot potential while enabling strong adaptation to new domains. Experiments across semantic, instance, and panoptic segmentation on five benchmarks demonstrate that PrAda yields significant improvements over state-of-the-art and proposed baselines.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Rosi-2026-prada</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Rosi, Gabriele and Cermelli, Fabio and Masone, Carlo and Caputo, Barbara}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{PrAda}: Few-Shot Visual Adaptation for Text-Prompted Segmentation}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{IEEE/CVF Conference on Computer Vision and Pattern Recognition Findings (CVPR-F)}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2026}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/CVPRF71909.2026.00703}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{spatial intelligence, multi-modal intelligence}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2025</h2> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100" style="background-color:#00bc77"> <div>Conference</div> </abbr> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publication_preview/Karuppasamy-2025-driverintent-480.webp 480w,/assets/img/publication_preview/Karuppasamy-2025-driverintent-800.webp 800w,/assets/img/publication_preview/Karuppasamy-2025-driverintent-1400.webp 1400w," sizes="200px" type="image/webp"></source> <img src="/assets/img/publication_preview/Karuppasamy-2025-driverintent.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Figure from Towards Safer and Understandable Driver Intention Prediction" data-zoomable="" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"> </picture> </figure> </div> <div id="Karuppasamy-2025-driverintent" class="publication-entry col-sm-8" data-publication-type="Conference"> <div class="publication-summary"> <div class="publication-details"> <div class="title">Towards Safer and Understandable Driver Intention Prediction</div> <div class="author"> Mukilan Karuppasamy, Shankar Gangisetty, Shyam Nandan Rai, <em>Carlo Masone</em>, and C. V. Jawahar </div> <div class="periodical"> <em title="IEEE/CVF International Conference on Computer Vision (ICCV)">ICCV'25</em> </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a> <a href="https://arxiv.org/abs/2510.09200" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://openaccess.thecvf.com/content/ICCV2025/html/Karuppasamy_Towards_Safer_and_Understandable_Driver_Intention_Prediction_ICCV_2025_paper.html" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Paper</a> </div> </div> </div> <div class="abstract hidden"> <p>Autonomous driving (AD) systems are becoming increasingly capable of handling complex tasks, mainly due to recent advances in deep learning and AI. As interactions between autonomous systems and humans increase, the interpretability of decision-making processes in driving systems becomes increasingly crucial for ensuring safe driving operations. Successful human-machine interaction requires understanding the underlying representations of the environment and the driving task, which remains a significant challenge in deep learning-based systems. To address this, we introduce the task of interpretability in maneuver prediction before they occur for driver safety, i.e., driver intent prediction (DIP), which plays a critical role in AD systems. To foster research in interpretable DIP, we curate the eXplainable Driving Action Anticipation Dataset (DAAD-X), a new multimodal, ego-centric video dataset to provide hierarchical, high-level textual explanations as causal reasoning for the driver's decisions. These explanations are derived from both the driver's eye-gaze and the ego-vehicle's perspective. Next, we propose Video Concept Bottleneck Model (VCBM), a framework that generates spatio-temporally coherent explanations inherently, without relying on post-hoc techniques. Finally, through extensive evaluations of the proposed VCBM on the DAAD-X dataset, we demonstrate that transformer-based models exhibit greater interpretability than conventional CNN-based models. Additionally, we introduce a multilabel t-SNE visualization technique to illustrate the disentanglement and causal correlation among multiple explanations.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Karuppasamy-2025-driverintent</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Karuppasamy, Mukilan and Gangisetty, Shankar and Rai, Shyam Nandan and Masone, Carlo and Jawahar, C. V.}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Towards Safer and Understandable Driver Intention Prediction}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{IEEE/CVF International Conference on Computer Vision (ICCV)}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/ICCV51701.2025.02354}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{spatial intelligence, multi-modal intelligence, interpretability}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100" style="background-color:#00bc77"> <div>Conference</div> </abbr> <figure> <picture> <img src="/assets/img/publication_preview/Cuttano-2025-samwise.gif" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Figure from SAMWISE: Infusing Wisdom in SAM2 for Text-Driven Video Segmentation" data-zoomable="" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"> </picture> </figure> </div> <div id="Cuttano-2025-samwise" class="publication-entry col-sm-8" data-publication-type="Conference"> <div class="publication-summary"> <div class="publication-details"> <div class="title">SAMWISE: Infusing Wisdom in SAM2 for Text-Driven Video Segmentation</div> <div class="author"> Claudia Cuttano, Gabriele Trivigno, Gabriele Rosi, <em>Carlo Masone</em>, and Giuseppe Averta </div> <div class="periodical"> <em title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)">CVPR'25</em> </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a> <a href="https://arxiv.org/abs/2411.17646" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Cuttano_SAMWISE_Infusing_Wisdom_in_SAM2_for_Text-Driven_Video_Segmentation_CVPR_2025_paper.html" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Paper</a> <a href="https://github.com/ClaudiaCuttano/SAMWISE" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> <a href="https://claudiacuttano.github.io/SAMWISE/" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Project Page</a> </div> </div> <div class="publication-award-group"> <span class="publication-award">Highlight</span> <div id="Cuttano-2025-samwise-award" class="publication-award-note"> <p>Top 13.48% accepted submissions. Top 2.98% received submissions</p> </div> </div> </div> <div class="abstract hidden"> <p>Referring Video Object Segmentation (RVOS) relies on natural language expressions to segment an object in a video clip. Existing methods restrict reasoning either to independent short clips, losing global context, or process the entire video offline, impairing their application in a streaming fashion. In this work, we aim to surpass these limitations and design an RVOS method capable of effectively operating in streaming-like scenarios while retaining contextual information from past frames. We build upon the Segment-Anything 2 (SAM2) model, that provides robust segmentation and tracking capabilities and is naturally suited for streaming processing. We make SAM2 wiser, by empowering it with natural language understanding and explicit temporal modeling at the feature extraction stage, without fine-tuning its weights, and without outsourcing modality interaction to external models. To this end, we introduce a novel adapter module that injects temporal information and multi-modal cues in the feature extraction process. We further reveal the phenomenon of tracking bias in SAM2 and propose a learnable module to adjust its tracking focus when the current frame features suggest a new object more aligned with the caption. Our proposed method, SAMWISE, achieves state-of-the-art across various benchmarks, by adding a negligible overhead of less than 5 M parameters. Code is available at https://github.com/ClaudiaCuttano/SAMWISE.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Cuttano-2025-samwise</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Cuttano, Claudia and Trivigno, Gabriele and Rosi, Gabriele and Masone, Carlo and Averta, Giuseppe}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{SAMWISE}: Infusing Wisdom in {SAM2} for Text-Driven Video Segmentation}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2025}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/CVPR52734.2025.00322}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{spatial intelligence, multi-modal intelligence}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li> </ol> <h2 class="bibliography">2024</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100" style="background-color:#00bc77"> <div>Conference</div> </abbr> <figure> <picture> <img src="/assets/img/publication_preview/Berton-2024-meshvpr.gif" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Figure from MeshVPR: Citywide Visual Place Recognition Using 3D Meshes" data-zoomable="" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"> </picture> </figure> </div> <div id="Berton-2024-meshvpr" class="publication-entry col-sm-8" data-publication-type="Conference"> <div class="publication-summary"> <div class="publication-details"> <div class="title">MeshVPR: Citywide Visual Place Recognition Using 3D Meshes</div> <div class="author"> Gabriele Berton, Lorenz Junglas, Riccardo Zaccone, Thomas Pollok, Barbara Caputo, and <em>Carlo Masone</em> </div> <div class="periodical"> <em title="European Conference on Computer Vision (ECCV)">ECCV'24</em> </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a> <a href="https://arxiv.org/abs/2406.02776" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://link.springer.com/chapter/10.1007/978-3-031-72904-1_19" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Paper</a> <a href="https://www.youtube.com/watch?v=rWF-LfsDJKA" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Video</a> <a href="https://github.com/gmberton/MeshVPR" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Code</a> <a href="https://meshvpr.github.io/" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Project Page</a> </div> </div> </div> <div class="abstract hidden"> <p>Mesh-based scene representation offers a promising direction for simplifying large-scale hierarchical visual localization pipelines, combining a visual place recognition step based on global features (retrieval) and a visual localization step based on local features. While existing work demonstrates the viability of meshes for visual localization, the impact of using synthetic databases rendered from them in visual place recognition remains largely unexplored. In this work we investigate using dense 3D textured meshes for large-scale Visual Place Recognition (VPR). We identify a significant performance drop when using synthetic mesh-based image databases compared to real-world images for retrieval. To address this, we propose MeshVPR, a novel VPR pipeline that utilizes a lightweight features alignment framework to bridge the gap between real-world and synthetic domains. MeshVPR leverages pre-trained VPR models and is efficient and scalable for city-wide deployments. We introduce novel datasets with freely available 3D meshes and manually collected queries from Berlin, Paris, and Melbourne. Extensive evaluations demonstrate that MeshVPR achieves competitive performance with standard VPR pipelines, paving the way for mesh-based localization systems.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Berton-2024-meshvpr</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1007/978-3-031-72904-1_19}</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Berton, Gabriele and Junglas, Lorenz and Zaccone, Riccardo and Pollok, Thomas and Caputo, Barbara and Masone, Carlo}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{European Conference on Computer Vision ({ECCV})}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{{MeshVPR}: Citywide Visual Place Recognition Using {3D} Meshes}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2024}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{15132}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{321--339}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{localization, spatial intelligence, multi-modal intelligence}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2022</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100" style="background-color:#00bc77"> <div>Conference</div> </abbr> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publication_preview/Paolicelli-2022-semantic-480.webp 480w,/assets/img/publication_preview/Paolicelli-2022-semantic-800.webp 800w,/assets/img/publication_preview/Paolicelli-2022-semantic-1400.webp 1400w," sizes="200px" type="image/webp"></source> <img src="/assets/img/publication_preview/Paolicelli-2022-semantic.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Figure from Learning Semantics for Visual Place Recognition through Multi-Scale Attention" data-zoomable="" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"> </picture> </figure> </div> <div id="Paolicelli-2022-semantic" class="publication-entry col-sm-8" data-publication-type="Conference"> <div class="publication-summary"> <div class="publication-details"> <div class="title">Learning Semantics for Visual Place Recognition through Multi-Scale Attention</div> <div class="author"> V. Paolicelli, A. Tavera, G. Berton, <em>C. Masone</em>, and B. Caputo </div> <div class="periodical"> <em title="International Conference on Image Analysis and Processing (ICIAP)">ICIAP'22</em> </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a> <a href="https://arxiv.org/abs/2201.09701" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://link.springer.com/chapter/10.1007/978-3-031-06430-2_38" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Paper</a> </div> </div> </div> <div class="abstract hidden"> <p>In this paper we address the task of visual place recognition (VPR), where the goal is to retrieve the correct GPS coordinates of a given query image against a huge geotagged gallery. While recent works have shown that building descriptors incorporating semantic and appearance information is beneficial, current state-of-the-art methods opt for a top down definition of the significant semantic content. Here we present the first VPR algorithm that learns robust global embeddings from both visual appearance and semantic content of the data, with the segmentation process being dynamically guided by the recognition of places through a multi-scale attention module. Experiments on various scenarios validate this new approach and demonstrate its performance against state-of-the-art methods. Finally, we propose the first synthetic-world dataset suited for both place recognition and segmentation tasks.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@inproceedings</span><span class="p">{</span><span class="nl">Paolicelli-2022-semantic</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Paolicelli, V. and Tavera, A. and Berton, G. and Masone, C. and Caputo, B.}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{Learning Semantics for Visual Place Recognition through Multi-Scale Attention}</span><span class="p">,</span>
+  <span class="na">booktitle</span> <span class="p">=</span> <span class="s">{International Conference on Image Analysis and Processing (ICIAP)}</span><span class="p">,</span>
+  <span class="na">editor</span> <span class="p">=</span> <span class="s">{Sclaroff, Stan and Distante, Cosimo and Leo, Marco and Farinella, Giovanni M. and Tombari, Federico}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2022}</span><span class="p">,</span>
+  <span class="na">publisher</span> <span class="p">=</span> <span class="s">{Springer International Publishing}</span><span class="p">,</span>
+  <span class="na">address</span> <span class="p">=</span> <span class="s">{Cham}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{454-466}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1007/978-3-031-06430-2_38}</span><span class="p">,</span>
+  <span class="na">isbn</span> <span class="p">=</span> <span class="s">{978-3-031-06430-2}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{localization, fine grained understanding, spatial intelligence, multi-modal intelligence}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> <h2 class="bibliography">2020</h2> <ol class="bibliography"><li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100" style="background-color:#b947f3"> <div>Journal</div> </abbr> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/publication_preview/Alberti-2020-idda-480.webp 480w,/assets/img/publication_preview/Alberti-2020-idda-800.webp 800w,/assets/img/publication_preview/Alberti-2020-idda-1400.webp 1400w," sizes="200px" type="image/webp"></source> <img src="/assets/img/publication_preview/Alberti-2020-idda.jpg" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Figure from IDDA: A Large-Scale Multi-Domain Dataset for Autonomous Driving" data-zoomable="" loading="lazy" onerror="this.onerror=null; $('.responsive-img-srcset').remove();"> </picture> </figure> </div> <div id="Alberti-2020-idda" class="publication-entry col-sm-8" data-publication-type="Journal"> <div class="publication-summary"> <div class="publication-details"> <div class="title">IDDA: A Large-Scale Multi-Domain Dataset for Autonomous Driving</div> <div class="author"> E. Alberti, A. Tavera, <em>C. Masone</em>, and B. Caputo </div> <div class="periodical"> <em title="IEEE Robotics and Automation Letters">RA-L</em> </div> <div class="periodical"> </div> <div class="links"> <a class="abstract btn btn-sm z-depth-0" role="button">Abstract</a> <a href="https://arxiv.org/abs/2004.08298" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">arXiv</a> <a class="bibtex btn btn-sm z-depth-0" role="button">Bib</a> <a href="https://ieeexplore.ieee.org/abstract/document/9336674" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Paper</a> <a href="https://idda-dataset.github.io/home/" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">Project Page</a> </div> </div> </div> <div class="abstract hidden"> <p>Semantic segmentation is key in autonomous driving. Using deep visual learning architectures is not trivial in this context, because of the challenges in creating suitable large scale annotated datasets. This issue has been traditionally circumvented through the use of synthetic datasets, that have become a popular resource in this field. They have been released with the need to develop semantic segmentation algorithms able to close the visual domain shift between the training and test data. Although exacerbated by the use of artificial data, the problem is extremely relevant in this field even when training on real data. Indeed, weather conditions, viewpoint changes and variations in the city appearances can vary considerably from car to car, and even at test time for a single, specific vehicle. How to deal with domain adaptation in semantic segmentation, and how to leverage effectively several different data distributions (source domains) are important research questions in this field. To support work in this direction, this letter contributes a new large scale, synthetic dataset for semantic segmentation with more than 100 different source visual domains. The dataset has been created to explicitly address the challenges of domain shift between training and test data in various weather and view point conditions, in seven different city types. Extensive benchmark experiments assess the dataset, showcasing open challenges for the current state of the art.</p> </div> <div class="bibtex hidden"> <figure class="highlight"><pre><code class="language-bibtex" data-lang="bibtex"><span class="nc">@article</span><span class="p">{</span><span class="nl">Alberti-2020-idda</span><span class="p">,</span>
+  <span class="na">author</span> <span class="p">=</span> <span class="s">{Alberti, E. and Tavera, A. and Masone, C. and Caputo, B.}</span><span class="p">,</span>
+  <span class="na">journal</span> <span class="p">=</span> <span class="s">{IEEE Robotics and Automation Letters}</span><span class="p">,</span>
+  <span class="na">title</span> <span class="p">=</span> <span class="s">{IDDA: A Large-Scale Multi-Domain Dataset for Autonomous Driving}</span><span class="p">,</span>
+  <span class="na">year</span> <span class="p">=</span> <span class="s">{2020}</span><span class="p">,</span>
+  <span class="na">volume</span> <span class="p">=</span> <span class="s">{5}</span><span class="p">,</span>
+  <span class="na">number</span> <span class="p">=</span> <span class="s">{4}</span><span class="p">,</span>
+  <span class="na">pages</span> <span class="p">=</span> <span class="s">{5526-5533}</span><span class="p">,</span>
+  <span class="na">doi</span> <span class="p">=</span> <span class="s">{10.1109/LRA.2020.3009075}</span><span class="p">,</span>
+  <span class="na">keywords</span> <span class="p">=</span> <span class="s">{fine grained understanding, driving, robust learning, spatial intelligence, multi-modal intelligence}</span><span class="p">,</span>
+<span class="p">}</span></code></pre></figure> </div> </div> </div> </li></ol> </div> </section> </article> <script type="module" src="/assets/js/research-demo-player.js?35eb79072fec998d4b10e7e2230fc642"></script> </main> <footer class="cm-copyright">© Copyright 2024 Carlo Masone</footer> </div> </div> </div> <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script> <script src="/assets/js/bootstrap.bundle.min.js"></script> <script src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/js/zoom.js?85ddb88934d28b74e78031fd54cf8308"></script> <script src="/assets/js/no_defer.js?2781658a0a2b13ed609542042a859126"></script> <script defer src="/assets/js/common.js?dc97b120c84ed6d0257d7ae99f43fd23"></script> <script defer src="/assets/js/copy_code.js?12775fdf7f95e901d7119054556e495f" type="text/javascript"></script> <script type="text/javascript">
+    window.MathJax = {
+      tex: {
+        tags: 'ams',
+      },
+    };
+  </script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/js/vanilla-back-to-top.min.js?f40d453793ff4f64e238e420181a1d17"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/js/search/ninja-keys.min.js?601a2d3465e2a52bec38b600518d5f70"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script>
+    let searchTheme = determineComputedTheme();
+    const ninjaKeys = document.querySelector('ninja-keys');
+
+    if (searchTheme === 'dark') {
+      ninjaKeys.classList.add('dark');
+    } else {
+      ninjaKeys.classList.remove('dark');
+    }
+
+  </script> <script>
+    // get the ninja-keys element
+    const ninja = document.querySelector('ninja-keys');
+
+    // Navigation, news and research
+    ninja.data = [{
+          id: "nav-home",
+          title: "Home",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/";
+          },
+        },{
+          id: "nav-about-me",
+          title: "About Me",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/about/";
+          },
+        },{
+          id: "nav-research",
+          title: "Research",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{
+          id: "nav-team",
+          title: "Team",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/team/";
+          },
+        },{
+          id: "nav-openings",
+          title: "Openings",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/openings/";
+          },
+        },{
+          id: "nav-news",
+          title: "News",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/news/";
+          },
+        },{
+          id: "nav-publications",
+          title: "Publications",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "news-trophy-i-have-been-nominated-as-an-outstanding-reviewer-for-cvpr-2024-third-year-in-a-row-open-mouth",
+              title: '<img class="emoji" title=":trophy:" alt=":trophy:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f3c6.png" height="20" width="20"> I have been nominated as an Outstanding Reviewer for CVPR 2024! Third...',
+              description: "CVPR recognized me as an Outstanding Reviewer for the third year in a row.",
+              section: "News",},{id: "news-scroll-our-paper-mask2anomaly-mask-transformer-for-universal-open-set-segmentation-was-accepted-to-ieee-transactions-on-pattern-analysis-and-machine-intelligence-kudos-to-shyam-nandan-rai-for-the-achievement",
+              title: '<img class="emoji" title=":scroll:" alt=":scroll:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f4dc.png" height="20" width="20"> Our paper Mask2Anomaly: Mask Transformer for Universal Open-set Segmentation was accepted to...',
+              description: "Our work on universal open-set segmentation was accepted to IEEE Transactions on Pattern Analysis and Machine Intelligence.",
+              section: "News",},{id: "news-star-for-the-second-year-in-a-row-i-am-serving-as-area-chair-for-the-wacv-conference",
+              title: '<img class="emoji" title=":star:" alt=":star:" src="https://github.githubassets.com/images/icons/emoji/unicode/2b50.png" height="20" width="20"> For the second year in a row, I am serving as Area...',
+              description: "I am serving as an Area Chair for WACV for the second year in a row.",
+              section: "News",},{id: "news-scroll-our-paper-meshvpr-citywide-visual-place-recognition-using-3d-meshes-was-accepted-to-eccv-2024-check-out-the-project-page",
+              title: '<img class="emoji" title=":scroll:" alt=":scroll:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f4dc.png" height="20" width="20"> Our paper MeshVPR: Citywide Visual Place Recognition Using 3D Meshes was accepted...',
+              description: "Our paper on citywide visual place recognition using 3D meshes was accepted at ECCV 2024.",
+              section: "News",},{id: "news-i-am-happy-to-serve-as-area-chair-for-the-ieee-cvf-cvpr-2027-conference",
+              title: 'I am happy to serve as Area Chair for the IEEE/CVF CVPR 2027...',
+              description: "",
+              section: "News",},{id: "news-for-the-past-couple-of-years-i-abandoned-this-space-due-to-too-many-commitments-i-have-finally-got-to-revamp-this-website-and-i-will-keep-it-updated",
+              title: 'For the past couple of years I abandoned this space, due to too...',
+              description: "",
+              section: "News",},{id: "news-riccardo-zaccone-phd-defense",
+              title: 'Riccardo Zaccone PhD defense',
+              description: "On 27 October 2026, Riccardo Zaccone defended his thesis, “Algorithms and architectures for distributed training of deep neural networks.” Congratulations, Riccardo! ⭐",
+              section: "News",handler: () => {
+                  window.location.href = "/news/news_2026_10_27/";
+                },},{id: "news-3-journal-papers-accepted",
+              title: '3 Journal papers accepted',
+              description: "three of our works have been recently accepted: 2 in RA-L, and 1 in Machine Learning journal",
+              section: "News",handler: () => {
+                  window.location.href = "/news/news_2026_12_05/";
+                },},{id: "research-continuous-neural-networks",
+              title: 'Continuous neural networks',
+              description: "Early-stage research on implicit neural representations and coordinate networks for continuous signals.",
+              section: "Research",handler: () => {
+                  window.location.href = "/research/continuous-neural-networks/";
+                },},{id: "research-multi-modal-intelligence",
+              title: 'Multi-modal intelligence',
+              description: "Research on learning and combining representations across language, images, video, and geometry.",
+              section: "Research",handler: () => {
+                  window.location.href = "/research/multi-modal-intelligence/";
+                },},{id: "research-other-machine-learning-research",
+              title: 'Other Machine Learning research',
+              description: "Research on anomaly prediction, federated and distributed learning, edge AI, and model interpretability.",
+              section: "Research",handler: () => {
+                  window.location.href = "/research/other-machine-learning/";
+                },},{id: "research-robotics",
+              title: 'Robotics',
+              description: "Research on shared control and planning, cooperative aerial transport, motion simulation, and robust robotic control.",
+              section: "Research",handler: () => {
+                  window.location.href = "/research/robotics/";
+                },},{id: "research-visual-and-spatial-understanding",
+              title: 'Visual and spatial understanding',
+              description: "Research on visual localization, image correspondence, dense scene understanding, and how scenes change over time.",
+              section: "Research",handler: () => {
+                  window.location.href = "/research/visual-and-spatial-understanding/";
+                },},{id: "theses-anomaly-segmentation-in-driving-scenes",
+              title: 'Anomaly segmentation in driving scenes.',
+              description: "A new benchmark and evaluation.",
+              section: "Theses",handler: () => {
+                  window.location.href = "/theses/dataset_uncertainty_carla/";
+                },},{
+            id: 'socials-email',
+            title: 'Send email',
+            section: 'Socials',
+            handler: () => {
+              window.open("mailto:%63%61%72%6C%6F.%6D%61%73%6F%6E%65@%70%6F%6C%69%74%6F.%69%74", "_blank");
+            },
+          },{
+            id: 'socials-orcid',
+            title: 'ORCID',
+            section: 'Socials',
+            handler: () => {
+              window.open("https://orcid.org/0000-0002-1609-9338", "_blank");
+            },
+          },{
+            id: 'socials-google-scholar',
+            title: 'Google Scholar',
+            section: 'Socials',
+            handler: () => {
+              window.open("https://scholar.google.com/citations?user=cM3Iz_4AAAAJ", "_blank");
+            },
+          },{
+            id: 'socials-researchgate',
+            title: 'ResearchGate',
+            section: 'Socials',
+            handler: () => {
+              window.open("https://www.researchgate.net/profile/Carlo-Masone/", "_blank");
+            },
+          },{
+            id: 'socials-scopus',
+            title: 'Scopus',
+            section: 'Socials',
+            handler: () => {
+              window.open("https://www.scopus.com/authid/detail.uri?authorId=36463980500", "_blank");
+            },
+          },{
+            id: 'socials-github',
+            title: 'GitHub',
+            section: 'Socials',
+            handler: () => {
+              window.open("https://github.com/cmas1", "_blank");
+            },
+          },{
+            id: 'socials-linkedin',
+            title: 'LinkedIn',
+            section: 'Socials',
+            handler: () => {
+              window.open("https://www.linkedin.com/in/cmasone", "_blank");
+            },
+          },{
+            id: 'socials-x',
+            title: 'X',
+            description: 'Twitter',
+            section: 'Socials',
+            handler: () => {
+              window.open("https://twitter.com/masone_carlo", "_blank");
+            },
+          },{
+          id: 'light-theme',
+          title: 'Change theme to light',
+          description: 'Change the theme of the site to Light',
+          section: 'Theme',
+          handler: () => {
+            setThemeSetting("light");
+          },
+        },
+        {
+          id: 'dark-theme',
+          title: 'Change theme to dark',
+          description: 'Change the theme of the site to Dark',
+          section: 'Theme',
+          handler: () => {
+            setThemeSetting("dark");
+          },
+        },
+        {
+          id: 'system-theme',
+          title: 'Use system default theme',
+          description: 'Change the theme of the site to System Default',
+          section: 'Theme',
+          handler: () => {
+            setThemeSetting("system");
+          },
+        },];
+  </script> </body> </html>
